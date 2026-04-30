@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" role="img" aria-label="">
+  <defs>
+    <linearGradient id="accent" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="100%" stop-color="#818cf8"/>
+    </linearGradient>
+  </defs>
+  <rect width="32" height="32" rx="9" fill="#06080d"/>
+  <path fill="url(#accent)" d="M8 23V9h8.2c2.8 0 4.3 1.5 4.3 4.8 0 3.5-2.1 5-4 5h-5V23H8Zm4.1-13.9v9.2h4c1 0 1.8-.85 1.8-4.55 0-3.95-.9-4.65-2-4.65h-3.8Z"/>
+</svg>

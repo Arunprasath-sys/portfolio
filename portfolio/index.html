@@ -1,0 +1,343 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="K. Arunprasath — Web Developer Portfolio | B.Tech IT | Java, SQL, Networking projects">
+  <meta name="theme-color" content="#06080d">
+  <title>K. Arunprasath — Developer Portfolio</title>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;600&family=Outfit:wght@400;500;600;700;800&family=DM+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="logo" href="#home"><span class="logo-text">Arunprasath</span><span class="logo-dot">.</span></a>
+
+      <div class="header-right">
+        <nav id="site-nav" class="site-nav" aria-label="Primary">
+          <ul class="nav-list">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#works">Works</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#expertise">Expertise</a></li>
+            <li><a href="#contact">Contact</a></li>
+            <li class="nav-dropdown-wrap">
+              <details class="nav-dropdown" id="nav-pages">
+                <summary class="nav-dropdown-summary">More</summary>
+                <ul class="nav-dropdown-list">
+                  <li><a href="#education">Education</a></li>
+                  <li><a href="resume-print.html" target="_blank" rel="noopener noreferrer">Resume (print)</a></li>
+                </ul>
+              </details>
+            </li>
+          </ul>
+          <div class="nav-mobile-extra">
+            <a class="header-link-contact" href="#contact">Let’s talk</a>
+            <a class="btn-start-project" href="mailto:karunprasath2004@gmail.com?subject=Project%20inquiry">Hire me</a>
+          </div>
+        </nav>
+
+        <div class="header-cta">
+          <a class="header-link-contact" href="#contact">Let’s talk</a>
+          <a class="btn-start-project" href="mailto:karunprasath2004@gmail.com?subject=Project%20inquiry">Start a project</a>
+        </div>
+
+        <div class="header-actions">
+          <button type="button" class="theme-toggle" id="theme-toggle" aria-label="Switch theme" title="Theme">
+            <span class="theme-icon theme-icon-moon" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+            </span>
+            <span class="theme-icon theme-icon-sun" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/></svg>
+            </span>
+          </button>
+        </div>
+
+        <button type="button" class="nav-toggle" aria-expanded="false" aria-controls="site-nav" aria-label="Open menu">
+          <span class="nav-toggle-bar"></span>
+          <span class="nav-toggle-bar"></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main" tabindex="-1">
+    <section id="home" class="hero brave-hero scene-root" aria-labelledby="hero-heading">
+      <div class="ambient-layer" aria-hidden="true">
+        <span class="ambient-blob ambient-blob--a"></span>
+        <span class="ambient-blob ambient-blob--b"></span>
+        <span class="ambient-blob ambient-blob--c"></span>
+      </div>
+      <div class="hero-particles" aria-hidden="true"></div>
+      <div class="hero-mesh" aria-hidden="true"></div>
+      <div class="hero-grain" aria-hidden="true"></div>
+      <div class="container container--hero-stage brave-hero-grid">
+        <div class="brave-hero-copy hero-rise">
+          <p class="brave-label">Available for opportunities · Villupuram, TN</p>
+          <h1 id="hero-heading" class="brave-headline">
+            Hey, I’m <span class="brave-name">K. Arunprasath</span>
+            — <strong>JAVA</strong>-leaning developer &amp; <strong>B.Tech IT</strong> final‑year student.
+          </h1>
+          <p class="brave-lead">
+            I design and simulate strong technical solutions—from <strong>MPTCP + cognitive-radio networking</strong> to clean <strong>front-end portfolios</strong>—with disciplined code, databases, and data structures at the core.
+          </p>
+          <pre class="brave-code-line" tabindex="0"><code><span class="code-fn">skills</span><span class="code-parens">()</span> → [<span class="code-str">Java</span>, <span class="code-str">SQL</span>, <span class="code-str">Python</span>, <span class="code-str">JavaScript</span>]</code></pre>
+          <div class="brave-hero-actions">
+            <a class="btn btn-solid" href="#works">Explore works</a>
+            <a class="btn btn-ghost-outline" href="resume-print.html" target="_blank" rel="noopener noreferrer">Download Résumé</a>
+          </div>
+        </div>
+        <figure class="brave-hero-photo hero-photo-wrap hero-photo-immersive">
+          <div class="brave-photo-frame" data-tilt data-tilt-intensity="11">
+            <img src="assets/dev/hero-developer.jpg" width="720" height="900" loading="eager"
+              decoding="async"
+              alt="Developer workspace — laptop displaying code editor on a wooden desk">
+          </div>
+          <figcaption class="visually-hidden">Development-themed photography used for this portfolio showcase only.</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section id="works" class="section section--muted works-brave">
+      <div class="container">
+        <header class="section-head" data-reveal style="--reveal-order: 0">
+          <p class="brave-section-kicker">Selected projects</p>
+          <h2 id="works-title" class="section-title">Works · development focus</h2>
+          <p class="section-lead">Featured builds and research—all tied to programming, networking, or web engineering.</p>
+        </header>
+
+        <div class="work-grid">
+          <article id="project-mptcp" class="work-card" data-reveal style="--reveal-order: 1">
+            <div class="work-card-media-wrap img-3d-tilt" data-tilt data-tilt-intensity="9">
+              <img class="work-card-img img-3d-inner" src="assets/dev/project-network.jpg" width="640" height="420" loading="lazy"
+                alt="Server room and network cabling — abstract representation of network optimization project">
+              <span class="work-card-badge">Simulation · Research</span>
+            </div>
+            <div class="work-card-body">
+              <h3 class="work-card-title">MPTCP + cognitive radio optimisation</h3>
+              <p class="work-card-desc">Enhances multipath throughput with spectrum-aware routing, ML-guided decisions, and FEC under dynamic conditions.</p>
+              <a class="work-card-arrow" href="#mptcp-detail">Case study</a>
+            </div>
+          </article>
+
+          <article id="project-site" class="work-card" data-reveal style="--reveal-order: 2">
+            <div class="work-card-media-wrap img-3d-tilt" data-tilt data-tilt-intensity="9">
+              <img class="work-card-img img-3d-inner" src="assets/dev/project-web-dev.jpg" width="640" height="420" loading="lazy"
+                alt="Laptop showing programming code">
+              <span class="work-card-badge">Frontend · Showcase</span>
+            </div>
+            <div class="work-card-body">
+              <h3 class="work-card-title">This portfolio interface</h3>
+              <p class="work-card-desc">Responsive static site you’re viewing — semantic HTML/CSS, typography system, accessibility, dual theme states.</p>
+              <span class="work-card-meta-inline">Pure HTML/CSS/JS • XAMPP-friendly</span>
+            </div>
+          </article>
+
+          <article id="project-java" class="work-card" data-reveal style="--reveal-order: 3">
+            <div class="work-card-media-wrap img-3d-tilt" data-tilt data-tilt-intensity="9">
+              <img class="work-card-img img-3d-inner" src="assets/dev/project-tools.jpg" width="640" height="420" loading="lazy"
+                alt="Laptop IDE development environment">
+              <span class="work-card-badge">Training · Full stack</span>
+            </div>
+            <div class="work-card-body">
+              <h3 class="work-card-title">Java full-stack certification track</h3>
+              <p class="work-card-desc">Q-Spider professional course—Java fundamentals, JDBC/SQL integrations, MVC-style structuring, agile collaboration drills.</p>
+              <span class="work-card-meta-inline">Stacks: Java • SQL • Web basics</span>
+            </div>
+          </article>
+        </div>
+
+        <div id="mptcp-detail" class="single-work-detail" data-reveal style="--reveal-order: 4">
+          <div class="single-work-grid single-work-grid--immersive">
+            <div class="single-work-media img-3d-tilt single-work-visual" data-tilt data-tilt-intensity="10">
+              <img src="assets/dev/project-network.jpg" width="800" height="520" loading="lazy"
+                alt="Network infrastructure visual for MPTCP research context">
+            </div>
+            <div class="single-work-copy">
+              <p class="brave-section-kicker">Detailed case · 2025</p>
+              <h3 class="single-work-title">Enhancing multipath TCP with cognitive radio</h3>
+              <p>Classical TCP underperforms in heterogeneous mobile environments. Combining <strong>Multipath TCP</strong> with <strong>cognitive radio sensing</strong> unlocks agile spectrum reuse while ML-assisted classifiers stabilize routing.</p>
+              <p>FEC shields bursty losses; adaptive power budgeting keeps handset &amp; IoT constraints realistic inside the simulator.</p>
+              <ul class="impact-list">
+                <li>Higher throughput vs plain TCP baseline</li>
+                <li>Better latency + packet delivery under churn</li>
+                <li>Scalable knobs for adaptive spectrum selection</li>
+              </ul>
+              <p class="work-card-meta-inline">Toolkit · OMNeT++/NS-like assumptions · Python ML glue · Java services</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="services" class="section section--elevated">
+      <div class="container">
+        <header class="section-head" data-reveal style="--reveal-order: 0">
+          <p class="brave-section-kicker">What I can help with</p>
+          <h2 id="services-title" class="section-title">Development services</h2>
+          <p class="section-lead">Everything below maps to coursework, certification labs, or self-built engineering practice.</p>
+        </header>
+        <div class="svc-grid">
+          <article class="svc-card" data-reveal style="--reveal-order: 1">
+            <div class="svc-icon" aria-hidden="true"></div>
+            <h3 class="svc-title">Core engineering</h3>
+            <p class="svc-text">Algorithms, structured Java/Python services, and SQL modeling for reliable back-office logic.</p>
+          </article>
+          <article class="svc-card" data-reveal style="--reveal-order: 2">
+            <div class="svc-icon" aria-hidden="true"></div>
+            <h3 class="svc-title">Web craftsmanship</h3>
+            <p class="svc-text">Accessible HTML/CSS systems, semantic layout, modular components, lightning-fast static delivery.</p>
+          </article>
+          <article class="svc-card" data-reveal style="--reveal-order: 3">
+            <div class="svc-icon" aria-hidden="true"></div>
+            <h3 class="svc-title">Network intelligence</h3>
+            <p class="svc-text">Research-grade simulations aligning transport protocols with ML + spectrum reasoning—ideal for proofs &amp; reports.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="section section--muted">
+        <div class="container about-split">
+        <div class="about-split-media img-3d-tilt about-media-immersive" data-tilt data-tilt-intensity="8">
+          <img src="assets/dev/project-tools.jpg" width="600" height="720" loading="lazy"
+            alt="Developer workstation with IDE open showing source code">
+        </div>
+        <div>
+          <header class="section-head" data-reveal style="--reveal-order: 0">
+            <p class="brave-section-kicker">Profile</p>
+            <h2 id="about-title" class="section-title">About me</h2>
+          </header>
+          <div class="about-copy">
+            <p><strong>Motivated, detail-focused</strong> final-year <strong>B.Tech Information Technology</strong> learner at Dr MGR Educational and Research Institute (CGPA&nbsp;7.9/10). I obsess over clarity—whether tightening code paths or refining lab documentation.</p>
+            <p>Comfortable bridging <strong>Java, Python, JavaScript,</strong> and <strong>SQL</strong>; experienced with coursework covering networks, clouds, databases, SDLC etiquette, certifications from <strong>Q-Spider Java Full Stack</strong>, fluent English + Tamil.</p>
+          </div>
+          <dl class="stat-row">
+            <div class="stat">
+              <dt>CGPA</dt>
+              <dd>7.9 / 10</dd>
+            </div>
+            <div class="stat">
+              <dt>Certs</dt>
+              <dd>Java full stack</dd>
+            </div>
+            <div class="stat">
+              <dt>Location</dt>
+              <dd>Villupuram</dd>
+            </div>
+          </dl>
+        </div>
+      </div>
+    </section>
+
+    <section id="expertise" class="section section--elevated">
+      <div class="container">
+        <header class="section-head" data-reveal style="--reveal-order: 0">
+          <p class="brave-section-kicker">Depth areas</p>
+          <h2 id="expertise-title" class="section-title">Technical expertise</h2>
+          <p class="section-lead">Grouped by how I leverage them daily.</p>
+        </header>
+
+        <div class="pill-board" data-reveal style="--reveal-order: 1">
+          <p class="pill-board-label">Programming &amp; data</p>
+          <div class="pill-row">
+            <span class="tech-pill">Java</span>
+            <span class="tech-pill">Python</span>
+            <span class="tech-pill">JavaScript</span>
+            <span class="tech-pill">SQL</span>
+            <span class="tech-pill">Data structures</span>
+          </div>
+          <p class="pill-board-label">Architecture &amp; infra awareness</p>
+          <div class="pill-row">
+            <span class="tech-pill">Networking</span>
+            <span class="tech-pill">Cloud concepts</span>
+            <span class="tech-pill">Git / GitHub</span>
+          </div>
+          <p class="pill-board-label">Creative leadership</p>
+          <div class="pill-row">
+            <span class="tech-pill">Team leadership</span>
+            <span class="tech-pill">Time management</span>
+            <span class="tech-pill">Adaptive learner</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="education" class="section section--muted education">
+      <div class="container">
+        <header class="section-head" data-reveal style="--reveal-order: 0">
+          <p class="brave-section-kicker">Credentials</p>
+          <h2 id="education-title" class="section-title">Education &amp; certifications</h2>
+        </header>
+        <ol class="timeline">
+          <li class="timeline-item" data-reveal style="--reveal-order: 1">
+            <div class="timeline-marker" aria-hidden="true"></div>
+            <div class="timeline-card">
+              <p class="timeline-meta">Undergraduate</p>
+              <h3 class="timeline-heading">Dr MGR Educational and Research Institute</h3>
+              <p class="timeline-role">B.Tech Information Technology · CGPA 7.9/10</p>
+            </div>
+          </li>
+          <li class="timeline-item" data-reveal style="--reveal-order: 2">
+            <div class="timeline-marker" aria-hidden="true"></div>
+            <div class="timeline-card">
+              <p class="timeline-meta">Higher secondary · XII</p>
+              <h3 class="timeline-heading">Sri Lakshmi Vidhyalaya MHSS</h3>
+              <p class="timeline-role">76% aggregate</p>
+            </div>
+          </li>
+        </ol>
+        <article class="cert-band" data-reveal style="--reveal-order: 3">
+          <h3 class="cert-band-title">Q-Spider · Java Full Stack Professional</h3>
+          <p>Deep dives into Java concurrency patterns, JDBC, SQL schema design, and collaborative coding standards.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="testimonials" class="section section--elevated testimonials">
+      <div class="container">
+        <header class="section-head" data-reveal style="--reveal-order: 0">
+          <p class="brave-section-kicker">Signals</p>
+          <h2 id="reviews-title" class="section-title">Reviews</h2>
+        </header>
+        <figure class="testimonial-shell" data-reveal style="--reveal-order: 1">
+          <blockquote>“Rare blend of disciplined engineering thinking and communicator-friendly storytelling in demo reviews.”</blockquote>
+          <figcaption>Placeholder · swap with mentor / manager quote</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section id="contact" class="section brave-contact section--muted">
+      <div class="container brave-contact-inner">
+        <div data-reveal style="--reveal-order: 0">
+          <p class="brave-section-kicker">Collaborate</p>
+          <h2 id="contact-title" class="section-title">Let’s engineer something pragmatic.</h2>
+          <p class="section-lead">Internships · junior engineer roles · research assistant gigs · freelance web builds.</p>
+          <ul class="contact-pills">
+            <li><a href="mailto:karunprasath2004@gmail.com">karunprasath2004@gmail.com</a></li>
+            <li><a href="tel:+918531016454">+91 85310 16454</a></li>
+          </ul>
+        </div>
+        <div class="contact-card-photo tilt-contact" data-reveal style="--reveal-order: 1" data-tilt data-tilt-intensity="7">
+          <img src="assets/dev/hero-developer.jpg" width="560" height="420" loading="lazy" alt="" role="presentation">
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© <span id="year"></span> K. Arunprasath · Development imagery curated for showcase.</p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
